@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --logitech-blue: #00507F;
+  --logitech-teal: #00B7C3;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Noto Sans TC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #F5F5F7;
+  color: #1A1A1A;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E5E5;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00B7C3;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-logitech-blue text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-opacity-90 active:scale-95;
+  }
+  .btn-teal {
+    @apply bg-logitech-teal text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-opacity-90 active:scale-95;
+  }
+  .glass-card {
+    @apply bg-white bg-opacity-80 backdrop-blur-md border border-white border-opacity-30 shadow-xl;
+  }
+}
+
+/* Exhibition Card Theme */
+.persona-card {
+  max-width: 380px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid rgba(0,0,0,0.05);
+}

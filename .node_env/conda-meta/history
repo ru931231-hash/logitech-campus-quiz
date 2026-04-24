@@ -1,0 +1,20 @@
+==> 2026-04-24 11:34:07 <==
+# cmd: /opt/anaconda3/bin/conda create -y -p ./.node_env -c conda-forge nodejs
+# conda version: 25.5.1
++conda-forge/noarch::ca-certificates-2026.4.22-hbd8a1cb_0
++conda-forge/osx-arm64::c-ares-1.34.6-hc919400_0
++conda-forge/osx-arm64::icu-78.3-hef89b57_0
++conda-forge/osx-arm64::libabseil-20260107.1-cxx17_h2062a1b_0
++conda-forge/osx-arm64::libbrotlicommon-1.2.0-hc919400_1
++conda-forge/osx-arm64::libbrotlidec-1.2.0-hc919400_1
++conda-forge/osx-arm64::libbrotlienc-1.2.0-hc919400_1
++conda-forge/osx-arm64::libcxx-22.1.4-h55c6f16_0
++conda-forge/osx-arm64::libev-4.33-h93a5062_2
++conda-forge/osx-arm64::libnghttp2-1.68.1-h8f3e76b_0
++conda-forge/osx-arm64::libsqlite-3.53.0-h1b79a29_0
++conda-forge/osx-arm64::libuv-1.51.0-h6caf38d_1
++conda-forge/osx-arm64::libzlib-1.3.2-h8088a28_2
++conda-forge/osx-arm64::nodejs-25.8.2-h7039424_0
++conda-forge/osx-arm64::openssl-3.6.2-hd24854e_0
++conda-forge/osx-arm64::zstd-1.5.7-hbf9d68e_6
+# update specs: ['nodejs']
